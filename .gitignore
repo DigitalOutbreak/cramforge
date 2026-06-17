@@ -1,0 +1,26 @@
+.DS_Store
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+build/
+**/build/
+coverage/
+**/coverage/
+
+# Local analysis/tool caches
+.fallow/
+**/.fallow/
+
+# Vercel local project links
+.vercel/
+**/.vercel/
+
+# Environment files
+.env*
+**/.env*
+.vercel
