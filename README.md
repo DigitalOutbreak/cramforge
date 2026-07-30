@@ -8,6 +8,8 @@ Import a DRM-free EPUB, read it chapter by chapter, and let your own coding
 agent work from generated Markdown files to create summaries, flashcards,
 quizzes, cram notes, and cheat sheets.
 
+![CramForge local-first study library](docs/images/cramforge.webp)
+
 ## What it does
 
 - Imports DRM-free EPUB files into a local chapter reader.
@@ -16,6 +18,8 @@ quizzes, cram notes, and cheat sheets.
 - Creates AI-readable Markdown study packs for every imported book.
 - Avoids provider lock-in: users can generate study content with whatever AI
   agent or model they already use.
+
+Built with Next.js, TypeScript, React, and local filesystem-based content.
 
 ## Quick start
 
